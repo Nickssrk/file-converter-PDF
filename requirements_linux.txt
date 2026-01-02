@@ -1,0 +1,27 @@
+# File Converter - Linux Requirements
+# Generated for Debian 13
+
+# Core Python packages
+Pillow==10.1.0          # Image processing
+img2pdf==0.4.4          # Image to PDF
+python-docx==1.1.0      # Word document handling
+PyPDF2==3.0.1           # PDF manipulation
+reportlab==4.0.4        # PDF generation
+pypdfium2==4.25.0       # PDF rendering
+pdf2docx==0.5.8         # PDF to Word
+unoconv==0.9.0          # Document conversion via LibreOffice
+
+# System integration
+python-apt==2.6.0       # APT package system
+dbus-python==1.3.2      # D-Bus integration
+
+# Optional but useful
+pdf2image==1.16.3       # PDF to image conversion
+
+# Build tools
+pyinstaller==6.2.0      # Create executable
+
+# Base packages (usually included)
+setuptools==69.0.3
+wheel==0.42.0
+pip==24.0

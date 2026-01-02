@@ -1,0 +1,27 @@
+# Core Dependencies (All Platforms)
+Pillow==10.1.0
+img2pdf==0.4.4
+python-docx==1.1.0
+PyPDF2==3.0.1
+reportlab==4.0.4
+pypdfium2==4.25.0
+pdf2docx==0.5.8
+
+# Platform-Specific Dependencies
+pywin32==306; sys_platform == "win32"
+comtypes==1.2.0; sys_platform == "win32"
+
+# Linux-Specific
+python-apt==2.6.0; sys_platform == "linux"
+dbus-python==1.3.2; sys_platform == "linux"
+
+# Optional for PDF to Image (better with system packages)
+pdf2image==1.16.3
+
+# Untuk building executable
+pyinstaller==6.2.0
+
+# Development tools
+pip==24.0
+setuptools==69.0.3
+wheel==0.42.0
